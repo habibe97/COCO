@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="tr-en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4K HD Duvar Kağıtları - Telefon ve Bilgisayar için Ücretsiz Wallpaper</title>
+    <meta name="description"
+        content="4K ve HD kalitede binlerce ücretsiz duvar kağıdı indirin. Anime, Nature, Aesthetic, Minimal, Dark, Neon, Car, Space wallpaper koleksiyonları. iPhone, Samsung, Xiaomi için optimize edilmiş.">
+    <meta name="keywords"
+        content="4k wallpaper, hd duvar kağıdı, anime wallpaper, nature wallpaper, aesthetic, minimal, dark wallpaper, neon, car wallpaper, space, galaxy, iphone wallpaper, samsung wallpaper">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- YENİ: Hero Bölümü -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">4K – HD Duvar Kağıtları</h1>
+                <p class="hero-subtitle">Telefon ve bilgisayarınız için sınırsız wallpaper koleksiyonu</p>
+                <div class="search-container hero-search">
+                    <input type="text" class="search-input" id="heroSearchInput"
+                        placeholder="Wallpaper ara... (örn: anime, nature, aesthetic)">
+                    <button class="btn btn-primary" id="heroSearchBtn">
+                        <i class="fas fa-search"></i> Ara
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- YENİ: Trendler Bölümü -->
+        <section class="trending-section">
+            <div class="section-header">
+                <h2><i class="fas fa-fire"></i> Bugünün Popülerleri</h2>
+                <p>Her gün güncellenen en popüler wallpaper'lar</p>
+            </div>
+            <div class="wallpapers-container" id="trendingContainer">
+                <!-- Trend wallpaper'lar buraya gelecek -->
+            </div>
+        </section>
+
+        <!-- YENİ: Ana Kategoriler -->
+        <section class="categories-main">
+            <div class="section-header">
+                <h2><i class="fas fa-th-large"></i> Popüler Kategoriler</h2>
+                <p>En çok aranan wallpaper kategorileri</p>
+            </div>
+            <div class="categories-grid" id="mainCategories">
+                <!-- Ana kategoriler buraya gelecek -->
+            </div>
+        </section>
+
+        <!-- YENİ: Telefon Modelleri -->
+        <section class="device-categories">
+            <div class="section-header">
+                <h2><i class="fas fa-mobile-alt"></i> Cihazınıza Özel</h2>
+                <p>Cihazınıza optimize edilmiş wallpaper'lar</p>
+            </div>
+            <div class="device-grid" id="deviceCategories">
+                <!-- Cihaz kategorileri buraya gelecek -->
+            </div>
+        </section>
+
+        <!-- MEVCUT İÇERİK (Aynen Korunuyor) -->
+        <header>
+            <h1>Ücretsiz Duvar Kağıtları İndir</h1>
+            <p class="app-description">HD kalitede binlerce duvar kağıdını ücretsiz indirin. Masaüstü ve mobil
+                cihazlarınız için mükemmel arka planlar!</p>
+        </header>
+
+        <div class="tabs">
+            <div class="tab active" data-tab="discover">
+                <i class="fas fa-compass"></i> Keşfet
+            </div>
+            <div class="tab" data-tab="favorites">
+                <i class="fas fa-heart"></i> Favorilerim
+            </div>
+            <!-- YENİ: Trendler Sekmesi -->
+            <div class="tab" data-tab="trending">
+                <i class="fas fa-fire"></i> Trendler
+            </div>
+        </div>
+
+        <section class="search-section" id="discoverSection">
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput"
+                    placeholder="Duvar kağıdı ara... (örn: doğa, sanat, teknoloji)">
+                <button class="btn btn-primary" id="searchBtn">
+                    <i class="fas fa-search"></i> Ara
+                </button>
+            </div>
+            <div class="categories" id="categories">
+                <!-- Categories will be populated by JavaScript -->
+            </div>
+        </section>
+
+        <section class="search-section" id="favoritesSection" style="display: none;">
+            <div class="search-container">
+                <input type="text" class="search-input" id="favoritesSearch" placeholder="Favorilerinizde ara...">
+                <button class="btn btn-danger" id="clearFavoritesBtn">
+                    <i class="fas fa-trash"></i> Tümünü Temizle
+                </button>
+            </div>
+        </section>
+
+        <!-- YENİ: Trendler Section -->
+        <section class="search-section" id="trendingSection" style="display: none;">
+            <div class="section-header">
+                <h3>Günlük Trend Wallpaper'lar</h3>
+                <p>En çok indirilen ve görüntülenen wallpaper'lar</p>
+            </div>
+            <div class="wallpapers-container" id="trendingWallpapersContainer">
+                <!-- Trend wallpaper'lar buraya gelecek -->
+            </div>
+        </section>
+
+        <div class="download-stats">
+            <div class="stat-item">
+                <div class="stat-value" id="totalDownloads">0</div>
+                <div>Toplam İndirme</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="todayDownloads">0</div>
+                <div>Bugünkü İndirme</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" id="favoritesCount">0</div>
+                <div>Favori Sayısı</div>
+            </div>
+            <!-- YENİ: Günlük Ziyaretçi -->
+            <div class="stat-item">
+                <div class="stat-value" id="dailyVisitors">0</div>
+                <div>Günlük Ziyaretçi</div>
+            </div>
+        </div>
+
+        <div class="wallpapers-container" id="wallpapersContainer">
+            <!-- Wallpapers will be populated by JavaScript -->
+        </div>
+
+        <div class="loading" id="loading">
+            <i class="fas fa-spinner fa-spin"></i>
+            Duvar kağıtları yükleniyor...
+        </div>
+
+        <div class="modal" id="imageModal">
+            <div class="modal-content">
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+                <img class="modal-img" id="modalImage" src="" alt="">
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p class="wallpaper-author">
+                        <i class="fas fa-user"></i> <span id="modalAuthor"></span>
+                    </p>
+
+                    <div class="similar-section" id="similarSection">
+                        <h3><i class="fas fa-tags"></i> Bunun gibi daha fazla</h3>
+                        <div class="similar-tags-container" id="similarTagsContainer">
+                            <!-- Benzer etiketler buraya JavaScript ile eklenecek -->
+                        </div>
+                    </div>
+
+                    <div class="download-options">
+                        <h3><i class="fas fa-download"></i> Çözünürlük Seçin</h3>
+                        <div class="resolution-options" id="resolutionOptions">
+                            <button class="resolution-btn active" data-resolution="small">Küçük (640x960)</button>
+                            <button class="resolution-btn" data-resolution="medium">Orta (1080x1920)</button>
+                            <button class="resolution-btn" data-resolution="large">Büyük (1920x2880)</button>
+                            <button class="resolution-btn" data-resolution="original">Orijinal</button>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button class="btn btn-success" id="downloadBtn">
+                            <i class="fas fa-download"></i> İndir
+                        </button>
+                        <button class="btn btn-primary" id="setWallpaperBtn">
+                            <i class="fas fa-desktop"></i> Duvar Kağıdı Yap
+                        </button>
+                        <button class="btn btn-warning" id="modalFavoriteBtn">
+                            <i class="fas fa-heart"></i> Favorilere Ekle
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="toast" id="toast">
+            <i class="fas fa-check-circle"></i>
+            <span id="toastMessage">İşlem başarılı!</span>
+        </div>
+
+        <!-- YENİ: Geliştirilmiş Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>4K HD Duvar Kağıtları</h4>
+                    <p>Telefon ve bilgisayarınız için en kaliteli wallpaper koleksiyonu</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Popüler Kategoriler</h4>
+                    <ul>
+                        <li><a href="#" data-category="anime">Anime Wallpaper</a></li>
+                        <li><a href="#" data-category="nature">Nature Wallpaper</a></li>
+                        <li><a href="#" data-category="aesthetic">Aesthetic</a></li>
+                        <li><a href="#" data-category="minimal">Minimal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Cihaz Desteği</h4>
+                    <ul>
+                        <li><a href="#" data-device="iphone">iPhone Wallpaper</a></li>
+                        <li><a href="#" data-device="samsung">Samsung Wallpaper</a></li>
+                        <li><a href="#" data-device="xiaomi">Xiaomi Wallpaper</a></li>
+                        <li><a href="#" data-device="tablet">Tablet Wallpaper</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footer-bottom">© 2025 Ücretsiz Duvar Kağıdı İndirme Uygulaması | Tüm duvar kağıtları ücretsiz
+                indirilebilir</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
